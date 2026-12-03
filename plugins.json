@@ -417,5 +417,26 @@
     "args": "",
     "verified": false,
     "official": false
+  },
+  {
+    "id": "aistudio12-socialmediascraper-mcp-node",
+    "name": "aistudio12/socialmediascraper-mcp-node",
+    "description": "SocialMediaScraper MIT stdio MCP: search and inspect a dated197-operation social-data catalog and preview unsent requests. Local planning is free; live data requires own key, prepaid credits and explicit paid opt-in. Node>=20. Docs: https://socialmediascraper.org/docs/ . Pricing: https://socialmediascraper.org/pricing/ .",
+    "category": "data",
+    "license": "MIT",
+    "repository": "https://github.com/aistudio12/socialmediascraper-mcp-node",
+    "author": "aistudio12",
+    "stars": 0,
+    "updated_at": "2026-12-01T11:31:10Z",
+    "language": "JavaScript",
+    "install_type": "npm",
+    "package": "https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz",
+    "command": "socialmediascraper-mcp",
+    "transport": "",
+    "server_url": "",
+    "environment": "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS;;'false' SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD;;'0'",
+    "args": "",
+    "verified": false,
+    "official": false
   }
 ]
