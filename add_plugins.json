@@ -417,5 +417,25 @@
     "args": "",
     "verified": false,
     "official": false
+  },
+  {
+    "id": "podhoc",
+    "name": "Podhoc",
+    "description": "Quote and generate private podcasts from source material at a chosen duration and language. Enter your delegated Podhoc Pro key when prompted. Generation uses account credits. Setup: https://podhoc.com/integrations/ai-agents/",
+    "category": "ai",
+    "license": "Proprietary hosted service",
+    "repository": "https://github.com/nexoapex/podhoc-releases",
+    "author": "Nexo Apex",
+    "stars": 1,
+    "updated_at": "2026-12-05T07:56:13Z",
+    "language": "Python",
+    "install_type": "remote",
+    "transport": "streamable-http",
+    "server_url": "https://api-ext.podhoc.com/v1/mcp",
+    "auth_type": "headers",
+    "requires_key": true,
+    "environment": "X-Api-Key",
+    "verified": false,
+    "official": false
   }
 ]
